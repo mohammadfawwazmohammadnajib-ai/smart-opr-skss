@@ -81,13 +81,14 @@ header .brand{display:flex;align-items:center;gap:12px}
 const LOGO=document.querySelector("header .logo").src;
 const CATS=["Akademik","Kokurikulum","Hal Ehwal Murid","Sukan","Kebajikan","Lain-lain"];
 const S={items:[],admin:false,view:"list",cur:null,editing:null,q:"",cat:"",loaded:false,err:"",db:null,auth:null,user:null,profile:null,saving:false,confirmDel:false,formErr:"",photos:[null,null,null,null],pcache:{},authMode:"login",authBusy:false,adminPanel:false};
-const FIREBASE_CONFIG={
-  apiKey:"AIzaSyBWgwEZYLih0c-YmvzXOwjLa93tJU2K2Q",
-  authDomain:"smart-opr-skss.firebaseapp.com",
-  projectId:"smart-opr-skss",
-  storageBucket:"smart-opr-skss.firebasestorage.app",
-  messagingSenderId:"831301760790",
-  appId:"1:831301760790:web:75ad092e69b11c3c868237"
+const FIREBASE_CONFIG = {
+  apiKey: "AIzaSyBWgwEZYgLih0c-YmvzXOwjLa93tJU2K2Q",
+  authDomain: "smart-opr-skss.firebaseapp.com",
+  projectId: "smart-opr-skss",
+  storageBucket: "smart-opr-skss.firebasestorage.app",
+  messagingSenderId: "831301760790",
+  appId: "1:831301760790:web:75ad092e69b11c3c868237"
+};
 };
 const fbApp=firebase.initializeApp(FIREBASE_CONFIG);
 S.auth=fbApp.auth();S.db=fbApp.firestore();
